@@ -1,76 +1,106 @@
-# Ahmed Hassan 👋
+<h1 align="center">Hi 👋, I'm Ahmed Hassan</h1>
+<h3 align="center">Computer Science Student | Full-Stack Developer | Tech Enthusiast</h3>
 
-### Computer Science Student | Aspiring Software Developer | Passionate About Building Real-World Solutions
-
-Welcome to my GitHub profile! I am a dedicated Computer Science student with a strong interest in software development, problem-solving, and modern technology. I enjoy learning new skills, building practical projects, and continuously improving as a developer.
+<p align="center">
+Passionate about software development, problem-solving, and building impactful technology for communities.  
+Currently learning and improving my skills in full-stack development, cloud technologies, and software engineering.
+</p>
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 Currently studying Computer Science
-* 💻 Focused on Frontend and Software Development
-* 🌱 Currently learning JavaScript, React, and Data Structures & Algorithms
-* 🔍 Interested in Web Development, AI, and Emerging Technologies
-* 📈 Committed to continuous growth and professional development
+- 🎓 Computer Science Student
+- 💻 Passionate about Web Development & Software Engineering
+- 🌱 Currently learning **Advanced Full-Stack Development**
+- ☁️ Exploring **Cloud & Backend Technologies**
+- 🎯 Goal: Build impactful tech solutions for communities
+- 📫 Reach me: **ahmedeyhassan2023@gmail.com**
 
 ---
 
-## 🛠️ Technical Skills
+## 🌐 Connect With Me
 
-### Programming Languages
+<p align="left">
+<a href="https://www.instagram.com/ahmed_hassan_isack/" target="blank">
+<img src="https://skillicons.dev/icons?i=instagram" height="45"/>
+</a>
 
-* JavaScript
-* Python
-* C++
+<a href="https://www.linkedin.com/in/ahmed-hassan-426383325/" target="blank">
+<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
+</a>
 
-### Web Technologies
-
-* HTML5
-* CSS3
-* Bootstrap
-* React
-
-### Tools & Platforms
-
-* Git
-* GitHub
-* VS Code
+<a href="mailto:ahmedeyhassan2023@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
+</a>
+</p>
 
 ---
 
-## 📌 Current Goals
+## 🛠️ Tech Stack
 
-* Build high-quality real-world projects
-* Strengthen problem-solving and coding skills
-* Learn backend development technologies
-* Contribute to open-source communities
-* Grow into a professional Software Engineer
+### Languages
+![JavaScript](https://skillicons.dev/icons?i=js)
+![TypeScript](https://skillicons.dev/icons?i=ts)
+![Java](https://skillicons.dev/icons?i=java)
+![Python](https://skillicons.dev/icons?i=python)
+![PHP](https://skillicons.dev/icons?i=php)
+![C++](https://skillicons.dev/icons?i=cpp)
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
+
+### Frameworks & Libraries
+![React](https://skillicons.dev/icons?i=react)
+![NextJS](https://skillicons.dev/icons?i=nextjs)
+![NodeJS](https://skillicons.dev/icons?i=nodejs)
+![Express](https://skillicons.dev/icons?i=express)
+![Django](https://skillicons.dev/icons?i=django)
+![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
+![Flutter](https://skillicons.dev/icons?i=flutter)
+![Firebase](https://skillicons.dev/icons?i=firebase)
+
+### Databases
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
+![MySQL](https://skillicons.dev/icons?i=mysql)
+
+### Cloud & Tools
+![AWS](https://skillicons.dev/icons?i=aws)
+![Vercel](https://skillicons.dev/icons?i=vercel)
+![Netlify](https://skillicons.dev/icons?i=netlify)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![Figma](https://skillicons.dev/icons?i=figma)
+![Linux](https://skillicons.dev/icons?i=linux)
 
 ---
 
-## 📂 Featured Projects
 
-* Personal Portfolio Website
-* Task Management App
-* Weather Application
-* JavaScript Practice Projects
-* Responsive Web Interfaces
 
----
+## 🏆 GitHub Trophies
 
-## 📫 Connect With Me
-
-* LinkedIn: [www.linkedin.com/in/ahmedjinaay](http://www.linkedin.com/in/ahmedjinaay)
-* GitHub: github.com/yourusername
-* Email: [your@email.com](mailto:your@email.com)
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=ahmedhassan25-26&theme=algolia&row=1&column=6"/>
+</p>
 
 ---
 
-## ⚡ Personal Motto
+## 📌 Current Focus
 
-**Learn consistently, build confidently, and improve daily.**
+- Building full-stack projects
+- Learning backend architecture
+- Open source contribution
+- Cloud & deployment systems
 
 ---
 
-⭐ Thank you for visiting my profile.
+## 💡 Fun Fact
+
+> “Technology becomes powerful when used to solve real problems.”
+
+---
+
+## 👀 Profile Views
+
+<p align="left">
+<img src="https://komarev.com/ghpvc/?username=ahmedhassan25-26&label=Profile%20Views&color=0e75b6&style=flat"/>
+</p>
